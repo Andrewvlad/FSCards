@@ -4,6 +4,16 @@ Only Ch.9 (Formation Skydiving) and Ch.7 (Collegiate) are watched and compared, 
 
 Newest first. A month lists the chapters revised that month, each compared with its previous edition. Formations lists each pool's renamed, removed, added and moved formations by key, naming a block by its first and last formation. Rules diffs the rest of the text: `-` lines are from the earlier edition, `+` lines from this one, and `(N)` is the PDF page number. Renumbered rules, rewrapped lines, page headers and footers, the table of contents and the formation pages are left out.
 
+## November 2026
+
+### Ch.9 Formation Skydiving ([`2026/November/fs.pdf`](2026/November/fs.pdf))
+
+No text changes.
+
+### Ch.7 Collegiate ([`2026/November/collegiate.pdf`](2026/November/collegiate.pdf))
+
+No text changes.
+
 ## August 2026
 
 ### Ch.9 Formation Skydiving ([`2026/August/fs.pdf`](2026/August/fs.pdf))
